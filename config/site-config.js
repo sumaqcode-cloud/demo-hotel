@@ -46,10 +46,10 @@ window.siteConfig = {
     /* ---------- Hero ---------- */
     hero: {
         eyebrow: 'Boutique Hotel en la Ciudad Blanca',
-        title: 'Descansa en el corazón de <em>Arequipa</em>.',
-        copy: 'Habitaciones elegantes, desayuno buffet y atención personalizada las 24 horas. A solo cinco minutos caminando de la Plaza de Armas.',
-        image: 'assets/images/hero/hero.jpg',
-        imageAlt: 'Piscina y fachada del Hotel Cumbre Azul al atardecer',
+        title: 'Duerme en el centro histórico, a cinco cuadras de la Plaza.',
+        copy: 'Habitaciones con techos altos, desayuno buffet y recepción las 24 horas en el centro de Arequipa.',
+        image: 'assets/images/hero/habitacion-arco.webp',
+        imageAlt: 'Habitación doble con cama de hierro y piso de madera',
         rating: '4.8',
         ratingLabel: 'Valoración de huéspedes',
         guestsLabel: '+3,500 huéspedes'
